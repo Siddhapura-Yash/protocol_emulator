@@ -1,0 +1,8 @@
+Verilator 5.054 2026-11-01 rev vUNKNOWN-built20261210-bbb60a4 (mod)
+RTL lint -Wall passed
+PASS reset, SPI CRC rejection and instruction readback
+PASS square wave: three periods of 30 high + 30 low
+PASS UART A5 39: 521 clocks/bit, stall with TX high
+PASS WAIT TEST BR IN PUSH, empty RX, side output and HALT
+PASS timeout fault and pin release
+ALL BASIC TESTS PASSED

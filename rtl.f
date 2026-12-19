@@ -1,0 +1,17 @@
+rtl/branch_unit.sv
+rtl/csr_controller.sv
+rtl/delay_counter.sv
+rtl/execution_controller.sv
+rtl/gpio_controller.sv
+rtl/host_spi.sv
+rtl/instruction_decoder.sv
+rtl/instruction_fetch.sv
+rtl/instruction_memory.sv
+rtl/protocol_datapath.sv
+rtl/protocol_emulator_top.sv
+rtl/protocol_engine.sv
+rtl/register_bank.sv
+rtl/shift_register_unit.sv
+rtl/sync_fifo.sv
+rtl/timeout_counter.sv
+rtl/tt_um_protocol_emulator.sv
